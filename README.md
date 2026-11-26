@@ -26,27 +26,58 @@ Benefits:
 • Reduced supply chain inefficiencies.
 
 ## Proposed Solution
-Remove These Lines
-1. Detailed explanation of the proposed solution
-2. How it addresses the problem
-3. Innovation and uniqueness of the solution
+1 - Agricultural supply network around Chennai
+
+- Kancheepuram
+- Tiruvallur
+- Chengalpattu
+- Ranipet
+- Vellore
+- Tiruvannamalai
+- Villupuram
+- Cuddalore
+- Krishnagiri
+- Dharmapuri
+- Salem
+- Erode
+These are 12 potential agricultural supply districts to investigate, not 12 districts that exclusively supply Chennai.
+
+2 - TYPES OF CUSTOMERS:
+
+. Houshold Customers
+. Small Retailers
+. Restaurents and Hotels
+
+3 - DIGITAL MARKETPLACE FARMER WINDOW:
+
+. Farmers should sumbit the quantity and variety of the crops they harvested
+. There should be 2 HUBS in every 12 listed places where farmers produce their harvest.,Transport Hub and  Local Hub
+LOCAL HUB: These hubs collect produce and sell it within the farmer's own district or nearby local markets.
+Local hub should have large cold storage. 
+TRANSPORT HUB: These hubs collect surplus produce or produce specifically allocated to other regions and deliver it to the cold storages at local hubs of those respective regions.
+. Since the deamnd and supply varies with region ,The App algorithm/AI will decide how much portion of the harvest to be submitted in which hub.
+.Based on the portions submitted to the each hubs,the farmers will be paid accordingly.For Local hub submission - No Transport charges,Storage charges etc.
+
+4 - DIGITAL MARKETPLACE CONSUMER WINDOW:
+.Household customers can order through app.[We can deliver people at very low and reliable cost by using efficient means of transport]
+.Retailers similarly can order in bulk
+.Restaurents also can order in daily or weekly basis.
+
+
+
+5 - DEMAND AND PRICE FORECASTING
+
+. We can use AGMAMARKET to track demand and supply parameters daily across crops and regions and can accordingly determine th price of the commodities for specific crops in specific regions.
+
 
 ## Technical Approach
-Remove These Lines
-1. Technologies to be used (e.g. programming languages, frameworks, hardware)
-2. Methodology and process for implementation <b>(Flow Charts/Images/ working prototype)</b>
+
 
 ## Feasibility and Viability
-Remove These Lines
-1. Analysis of the feasibility of the idea
-2. Potential challenges and risks
-3. Strategies for overcoming these challenges
+
 
 ## Impact and Benefits
-Remove These Lines
-1. Potential impact on the target audience
-2. Benefits of the solution (social, economic, environmental, etc.)
+
 
 ## Research and References
-Remove These Lines
-1. Details / Links of the reference and research work
+
